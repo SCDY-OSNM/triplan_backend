@@ -20,7 +20,7 @@ public class CouponCustomRepositoryImpl implements CouponCustomRepository {
         Coupon result = queryFactory
                 .selectFrom(coupon)
                 .where(coupon.couponId.eq(couponId))
-                .setLockMode(LockModeType.OPTIMISTIC)
+                .setLockMode(LockModeType.PESSIMISTIC_WRITE)
                 .fetchFirst();
 
         if(result == null) {
