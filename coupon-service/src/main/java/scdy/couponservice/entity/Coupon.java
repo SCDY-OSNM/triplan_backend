@@ -65,7 +65,6 @@ public class Coupon {
 
     private Integer couponAmountRemaining;
 
-    @Version
     private Long version;
 
     @Builder
